@@ -1,4 +1,4 @@
-# 基础语法  
+# 1 基础语法  
 ## 1 标题语法  
 # Heading level 1  
 ## Heading level 2  
@@ -187,8 +187,7 @@ This is a regular paragraph.
 </table>
 
 This is another regular paragraph.  
-# 基础语法结束  
 
 ---
 
-# 扩展语法开始  
+# 2 扩展语法开始  
